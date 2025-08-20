@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pysanky</title>
+    <style>
+      body {
+        background: linear-gradient(
+          180deg,
+          rgb(0, 90, 186) 0%,
+          rgb(253, 214, 0) 100%
+        );
+      }
+      h1 {
+        text-align: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+      }
+      h2 {
+        text-align: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+      }
+      img {
+        max-width: 100%;
+      }
+      p {
+        line-height: 1.8;
+      }
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1.5px solid rgb(0, 90, 186);
+        background-color: #fff;
+        font-size: 15px;
+        border-radius: 6px;
+        padding: 10px 15px;
+        transition: all 100ms ease-in-out;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+      }
+      .container {
+        max-width: 600px;
+        margin: 20px auto;
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+      }
+      .wikipedia {
+        display: block;
+        margin: 20px auto;
+        text-align: center;
+        border: 1.5px solid rgb(0, 90, 186);
+        background-color: #fff;
+        font-size: 15px;
+        border-radius: 6px;
+        padding: 8px 13px;
+        transition: all 100ms ease-in-out;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        width: 37%;
+      }
+      .wikipedia:hover {
+        background-color: rgb(0, 90, 186);
+        color: white;
+        cursor: pointer;
+        box-shadow: rgba(37, 39, 89, 0.4) 4px 8px 8px 0px;
+        transition: all 200ms ease-in-out;
+      }
+      footer {
+        text-align: center;
+        margin-right: 25px 0;
+        color: #474646;
+      }
+      .theme-button {
+        font-size: 15px;
+        background-color: black;
+        color: white;
+        padding: 5px 8px;
+      }
+      .theme-button:hover {
+        color: black;
+        background-color: white;
+      }
+      .pysanky-intro-picture {
+        border-radius: 10px;
+        transition: all 150ms ease-in-out;
+      }
+      .pysanky-intro-picture:hover {
+        transform: scale(1.1);
+      }
+      .grid {
+        margin: 15px 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 15px;
+      }
+      .grid img {
+        width: 100%;
+        border-radius: 8px;
+      }
+      .dark {
+        background: black;
+        color: white;
+      }
+      .dark .container {
+        background: rgba(255, 255, 255, 0.1);
+      }
+      .dark a {
+        color: plum;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="theme-button">Change Theme</button>
+    <div class="container">
+      <h1>The making of pysanky</h1>
+      <h2>My favorite hobby</h2>
+      <a
+        href="https://en.wikipedia.org/wiki/Egg_decorating_in_Slavic_culture"
+        target="_blank"
+      >
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/132/025/original/tim-mossholder-qN0UyRj4M2g-unsplash.jpg?1720349203"
+          class="pysanky-intro-picture"
+        />
+      </a>
+      <div class="grid">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/132/026/original/tim-mossholder-RqiBn65Fmok-unsplash.jpg?1720349213"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/132/027/original/tim-mossholder-C2JcaOlLWeE-unsplash.jpg?1720349233"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/132/028/original/tim-mossholder-oOlo3Q9ADz0-unsplash.jpg?1720349256"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/132/024/original/tim-mossholder-aKcrbLAoQt4-unsplash.jpg?1720349195"
+        />
+      </div>
+      <p>
+        Pysanky are Ukrainian decorated easter eggs. For pysanka usually white
+        eggs are used, hollowed out and cleaned. Intricate patterns are drawn
+        with beeswax on the eggs and then dipped into dye, going from lighter to
+        darker colours. The beginning of pysanky have been documented to be well
+        before the 10th century. First used as offerings and prayers, the eggs
+        are now mostly used as decorations and art form to keep the Ukrainian
+        spirit and traditions alive.
+        <br />
+        <a
+          href="https://en.wikipedia.org/wiki/Egg_decorating_in_Slavic_culture"
+          target="_blank"
+          class="wikipedia"
+          >Read on Wikipedia</a
+        >
+      </p>
+    </div>
+    <footer>
+      Coded by
+      <a href="https://www.shecodes.io/graduates/124062-marilene-stomp"
+        >Marilène Stomp</a
+      >
+    </footer>
+    <script>
+      function changeTheme() {
+        let body = document.querySelector("body");
+        if (body.classList.contains("dark")) {
+          body.classList.remove("dark");
+        } else {
+          body.classList.add("dark");
+        }
+      }
+      let themeButton = document.querySelector(".theme-button");
+      themeButton.addEventListener("click", changeTheme);
+    </script>
+  </body>
+</html>
